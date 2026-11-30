@@ -35,3 +35,10 @@
     Kelas  : A
     Status : Latihan pertemuan 6 ACTIVITY DIAGRAM: DARI SKENARIO KE ALUR AKTIVITAS
 
+    Nama   : Muhamad Rojaka
+    Nim    : 2406027
+    Kakas  : Draw.io
+    Kelas  : A
+    Status : Latihan pertemuan 7 SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS
+
+
