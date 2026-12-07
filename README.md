@@ -41,4 +41,12 @@
     Kelas  : A
     Status : Latihan pertemuan 7 SEQUENCE DIAGRAM: INTERAKSI OBJEK BERDASARKAN SKENARIO DAN KANDIDAT CLASS
 
+    
+    Nama   : Muhamad Rojaka
+    Nim    : 2406027
+    Kakas  : Draw.io
+    Kelas  : A
+    Status : Latihan pertemuan 8 SEQUENCE DIAGRAM: DARI KEBUTUHAN DAN SKENARIO KE +MODEL DESAIN
+
+
 
